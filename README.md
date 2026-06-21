@@ -2,13 +2,12 @@
 
 Computer Engineering graduate from Istanbul Technical University.
 
-I work across computer vision and applied machine learning, and I'm currently growing into AI engineering — LLM agents, RAG, and production AI systems.
-
+I work across AI engineering, applied data science, and machine learning — building LLM agents, RAG, and production AI systems — with a background in computer vision.
 ---
 
 **Experience**
 - **Yapı Kredi Teknoloji** — R&D Engineer, Data Science · Feb 2026 – Present
-- **FERGANİ UZAY** — Software Engineering Intern · Aug 2025 – Sept 2025
+- **Fergani Uzay** — Software Engineering Intern · Aug 2025 – Sept 2025
 - **Aselsan** — Software Engineering Intern (Test Centers Directorate) · Jul 2025 – Aug 2025
 
 
