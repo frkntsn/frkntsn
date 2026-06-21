@@ -6,9 +6,19 @@ I work across computer vision and applied machine learning, and I'm currently gr
 
 ---
 
+**Experience**
+- **Yapı Kredi Teknoloji** — R&D Engineer, Data Science · Feb 2026 – Present
+- **FERGANİ UZAY** — Software Engineering Intern · Aug 2025 – Sept 2025
+- **Aselsan** — Software Engineering Intern (Test Centers Directorate) · Jul 2025 – Aug 2025
+
+
+---
+
 **Stack**
 
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C#](https://img.shields.io/badge/-C%23-239120?style=flat-square&logo=c-sharp&logoColor=white)
+![.NET](https://img.shields.io/badge/-.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/-scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/-LangGraph-1C3C3C?style=flat-square)
